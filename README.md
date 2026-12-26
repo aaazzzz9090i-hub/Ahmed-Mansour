@@ -128,20 +128,7 @@ Egyptian E-Learning University (EELU)
 - Digital Egypt Pioneers Initiative (DEPI) — Full-Stack Development.
 - NTI — Full Stack Web Development using PHP.
 
----
 
-## 08 / GITHUB ANALYTICS
-
-<div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aaazzzz9090i-hub&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaazzzz9090i-hub&layout=compact&theme=tokyonight&hide_border=true" />
-<br/><br/>
-<img width="70%" src="https://streak-stats.demolab.com?user=aaazzzz9090i-hub&theme=tokyonight&hide_border=true" />
-<br/><br/>
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=aaazzzz9090i-hub&theme=tokyo-night&hide_border=true" />
-</div>
-
----
 
 ## 09 / CONNECT
 
