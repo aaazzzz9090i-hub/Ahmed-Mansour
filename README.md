@@ -3,3 +3,6 @@
 <p align="center">
   Building scalable applications and engineering meaningful digital solutions.
 </p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,html,css,js,react,sqlserver,git,github,vscode" />
+</p>
