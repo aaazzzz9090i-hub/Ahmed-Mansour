@@ -67,46 +67,9 @@ I believe great software is not just about writing code — it's about solving p
 - Problem Solving & Algorithms
 - Git & Version Control
 
----
 
-## 05 / FEATURED PROJECTS
 
-### 01 — LittleNest | Full-Stack E-Commerce Platform
-
-A children’s products e-commerce platform focused on product management, shopping experiences, and intelligent recommendations.
-
-**My contribution:**
-- Database design and ERD.
-- SQL Server database structure.
-- Database testing and deployment support.
-
-**Technologies:** SQL Server, Database Design, Docker.
-
-### 02 — Online Course Management System
-
-A C# application designed to manage courses, lessons, students, instructors, and enrollments.
-
-**My contribution:**
-- Lessons Management module.
-- Lesson repository and service structure.
-- Entity relationships and data operations.
-
-**Technologies:** C#, OOP, Entity Framework Core.
-
-### 03 — Tic-Tac-Toe AI
-
-A Python-based Tic-Tac-Toe application implementing the Minimax algorithm with Alpha-Beta Pruning.
-
-**My contribution:**
-- Alpha-Beta Pruning implementation.
-- Search optimization.
-- Node counting and algorithm analysis.
-
-**Technologies:** Python, Tkinter, Artificial Intelligence, Minimax.
-
----
-
-## 06 / CURRENT ENGINEERING FOCUS
+## 05 / CURRENT ENGINEERING FOCUS
 
 - Building stronger backend engineering skills.
 - Developing complete full-stack applications.
@@ -116,7 +79,7 @@ A Python-based Tic-Tac-Toe application implementing the Minimax algorithm with A
 
 ---
 
-## 07 / EDUCATION & DEVELOPMENT
+## 06 / EDUCATION & DEVELOPMENT
 
 **Education**
 
@@ -130,7 +93,7 @@ Egyptian E-Learning University (EELU)
 
 
 
-## 08 / CONNECT
+## 07 / CONNECT
 
 <div align="center">
 I'm always interested in learning, collaborating, and building meaningful software.
